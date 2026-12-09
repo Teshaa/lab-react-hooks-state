@@ -36,8 +36,10 @@ const App = () => {
         <option value="Dairy">Dairy</option>
       </select>
 
-      {/* TODO: pass selectedCategory and addToCart to ProductList */}
-      <ProductList />
+      <ProductList
+        selectedCategory={selectedCategory}
+        onAddToCart={addToCart}
+      />
 
       <Cart cart={cart} />
     </div>
