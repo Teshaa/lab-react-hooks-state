@@ -105,3 +105,33 @@ Your task is to implement these features using **React Hooks (`useState`)** whil
 - [CSS Modules Documentation](https://github.com/css-modules/css-modules)
 - [Jest Testing Framework](https://jestjs.io/)
 - [React Testing Library](https://testing-library.com) -->
+
+# GROCERY SHOPPING APP
+
+A simple website for shopping for groceries.
+
+What you can do
+Switch to dark mode: Press the button at the top to change the page from light to dark. Press it again to go back.
+
+Add items to your cart: Press "Add to Cart" under any product. It will appear in your cart, like "Milk is in your cart."
+
+Filter products: Use the dropdown menu to pick a category, like Fruit or Dairy. Only products from that category will show.
+
+See your cart total: The cart shows how many items you have added.
+
+How it works
+
+The app remembers a few things while you use it:
+
+Whether you chose light or dark mode
+What is in your cart
+Which category you picked
+
+Whenever one of these changes, the page updates right away to match.
+
+How to run it
+
+Open a terminal in the project folder.
+Type npm install and press Enter. This sets everything up.
+Type npm run dev and press Enter. This starts the app.
+Open the link that appears in your browser.
