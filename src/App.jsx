@@ -13,6 +13,11 @@ const App = () => {
     setCart([...cart, product])
   }
 
+  // Removes the item at the given position by keeping every other item
+  const removeFromCart = (indexToRemove) => {
+    setCart(cart.filter((item, index) => index !== indexToRemove))
+  }
+
   return (
     <div className={isDarkMode ? 'dark' : 'light'}>
       <h1>🛒 Shopping App</h1>
@@ -34,6 +39,8 @@ const App = () => {
         <option value="all">All</option>
         <option value="Fruits">Fruits</option>
         <option value="Dairy">Dairy</option>
+        <option value="Bakery">Bakery</option>
+        <option value="Meat">Meat</option>
       </select>
 
       <ProductList
@@ -41,7 +48,7 @@ const App = () => {
         onAddToCart={addToCart}
       />
 
-      <Cart cart={cart} />
+      <Cart cart={cart} onRemove={removeFromCart} />
     </div>
   )
 }
